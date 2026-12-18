@@ -4,6 +4,8 @@ An [OpenMinion](https://github.com/openminion/openminion) agent that checks plai
 
 Built for Cortensor Hackathon #5 on `openminion==0.1.27`.
 
+**Demo video (1:56):** https://github.com/lavinialencar/lexwatch/releases/download/v0.1.0/lexwatch-demo.mp4
+
 ## The problem
 
 [Acervo](https://acervodocs.com) publishes 46 free guides in Portuguese about everyday rights: unemployment insurance, MEI, voter registration, paternity leave. Every step of a guide cites a law and the date someone last checked it. Laws keep changing after a guide ships.
